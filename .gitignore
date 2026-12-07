@@ -1,5 +1,6 @@
 .env
 .venv/
-data/
+data/*
+!data/revision-notes.pdf
 __pycache__/
 .pytest_cache/

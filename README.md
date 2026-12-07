@@ -91,7 +91,7 @@ Tests (all LLM calls are mocked):
 
 `evaluate.py` indexes the PDF named in `eval_questions.json` into a fresh temporary index, runs retrieval for each question (no LLM calls), and reports hit rate@k and MRR@k for k = 1, 3, 5, plus the questions whose page was not in the top 5. Options: `--chunk-size` and `--backend chroma|pgvector`.
 
-`eval_questions.json` has 15 questions about a 10-page PDF of revision notes on tool calling, embeddings and RAG, each with the page that holds the answer. The PDF is in `data/`, which is gitignored, so it is not in the repository.
+`eval_questions.json` has 15 questions about a 10-page PDF of revision notes on tool calling, embeddings and RAG, each with the page that holds the answer. The PDF is included as `data/revision-notes.pdf`.
 
 Results (Chroma, overlap 200, `all-MiniLM-L6-v2`):
 
