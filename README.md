@@ -112,4 +112,5 @@ Results (Chroma, overlap 200, `all-MiniLM-L6-v2`):
 - Uploaded files are not saved; only their chunks are stored. Documents cannot be deleted from the app.
 - If the model marks an answer as found but cites no valid chunk, the answer is shown without citations.
 - The evaluation is small (15 questions, one PDF) and measures retrieval only, not answer quality.
+- The evaluation checks pages, not chunks: a hit means a chunk from the right page was retrieved, which is not always the chunk that holds the answer.
 - The pgvector table's vector size is fixed by the embedding model used when it was created.
