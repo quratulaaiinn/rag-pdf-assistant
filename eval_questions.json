@@ -1,0 +1,20 @@
+{
+  "pdf": "data/revision-notes.pdf",
+  "questions": [
+    {"question": "What does the model send back when it decides it needs a tool?", "page": 1},
+    {"question": "Which part of a tool calling system knows which code to run for each tool?", "page": 1},
+    {"question": "What should my app check before running the arguments a model gives it?", "page": 2},
+    {"question": "Why can't my app assume the conversation is over after the first tool result?", "page": 2},
+    {"question": "Which similarity measure only cares about the direction of two vectors and not their length?", "page": 3},
+    {"question": "What happens if I switch to a different embedding model after my documents are already stored?", "page": 4},
+    {"question": "Is FAISS a complete database or only a search library?", "page": 4},
+    {"question": "Why do we split big documents into smaller pieces before creating embeddings?", "page": 5},
+    {"question": "What kind of algorithm is HNSW?", "page": 5},
+    {"question": "What is done to the documents before the app can answer anything about them?", "page": 6},
+    {"question": "When is fine-tuning a better choice than RAG?", "page": 7},
+    {"question": "How can I search small pieces but still give the model the bigger section around them?", "page": 7},
+    {"question": "Can telling the model to only use the context fully stop it from making things up?", "page": 8},
+    {"question": "Is there a ready-made tool for measuring how good a RAG system is?", "page": 8},
+    {"question": "After I use RAG, does the model remember my documents for good?", "page": 9}
+  ]
+}
