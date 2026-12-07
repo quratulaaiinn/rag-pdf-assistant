@@ -3,6 +3,8 @@
 Upload PDFs, ask questions about them, and get answers that cite the page each answer came from.
 Built with Python, Streamlit, PyMuPDF, Sentence Transformers, ChromaDB or PostgreSQL + pgvector, and the official Gemini, OpenAI and Anthropic SDKs. No LangChain or LlamaIndex.
 
+![PDF Assistant answering a question with a page citation](screenshot.png)
+
 ## How it works
 
 Indexing (`ingestion.py`, `embeddings.py`, `vector_store.py` / `pgvector_store.py`):
